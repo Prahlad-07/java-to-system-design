@@ -7,5 +7,4 @@ public class Car {
     public  void drive(){
         System.out.println(brand + " car is driving at speed: " +speed);
     }
-
 }

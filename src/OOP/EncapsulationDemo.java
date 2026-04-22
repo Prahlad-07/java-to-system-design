@@ -11,7 +11,7 @@ class Bike {
         this.color =  color;
         this.speed = speed;
     }
-
+//prad
     public void setSpeed(int speed) {
         this.speed = speed;
     }
