@@ -1,17 +1,25 @@
+/**
+ * @author Prahlad Yadav
+ * @version 1.0
+ * @since 2026-02-14
+ */
 package OOP.Interfaces;
+
 /*
-  contract between two classes has been decided with the help of the interfaces;
-  it also works as a blueprint like the abstract class;
-*/
+ * Topic: Interfaces and polymorphism.
+ * Important 1: An interface defines a contract and allows one reference type to work with many implementations.
+ * Important 2: This is a key design skill because it reduces dependency on concrete classes.
+ */
 public class InterfacesDemo {
     public static void main(String[] args) {
-//        ElectricCar e1 = new ElectricCar();
-//        e1.applyBreaks();
-//        e1.turnLeft();
-        CarControl myCar1 = new ElectricCar();
-        CarControl myCar2= new SportsCar();
-        myCar2.accelerate();
-        myCar2.applyBreaks();
-        myCar1.turnLeft();
+        CarControl cityCar = new ElectricCar();
+        CarControl raceCar = new SportsCar();
+
+        cityCar.accelerate();
+        cityCar.turnLeft();
+
+        raceCar.accelerate();
+        raceCar.turnRight();
+        raceCar.applyBrakes();
     }
 }

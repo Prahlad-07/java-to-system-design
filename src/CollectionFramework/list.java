@@ -1,51 +1,59 @@
+/**
+ * @author Prahlad Yadav
+ * @version 1.0
+ * @since 2026-02-14
+ */
 package CollectionFramework;
-import  java.util.*;
 
-import static javax.swing.UIManager.get;
+/*
+ * Topic: Java Collection Framework.
+ * Important 1: Learn the difference between interfaces like List and concrete classes like ArrayList and LinkedList.
+ * Important 2: Choose the collection based on duplicates, ordering, lookup needs, and update patterns.
+ */
+import java.util.ArrayList;
+import java.util.LinkedList;
+import java.util.List;
 
 public class list {
-    /*
-    store elements in ordered format-->
-    duplicate allowed
-     */
     public static void main(String[] args) {
-         /*
-    store elements in ordered format-->
-    duplicate allowed
-         */
-        List<Integer>arr = new ArrayList<>();
-    /*
-    Arraylist-->it can increase the size dynamically;
-     */
-        ArrayList<Integer>brr = new ArrayList<>(11);
-        arr.add(8);
-        brr.add(1);
-        brr.add(3);
-        brr.add(55);
-        brr.add(54);
-        brr.add(823);
-        brr.add(856);
-//        for(int i = 1;  i < brr.size(); i++){
-//            System.out.println(brr.get(i));
-//        }
+        ListStudyExample.run();
+    }
+}
 
-        brr.add(1, 10);
-        brr.set(4,23);
-        for(int x : brr){
-            System.out.println(x);
-        }
-       //can be modified-->
-        List<String>str = Arrays.asList("Prahlad", "Sonal", "Love");
-        str.set(0, "gola");
-        System.out.println(str.get(0));
-        //can not be modified
-        List<Integer>a = List.of(1,3,4,5,5);
-//        a.add(9);
-        int val = a.get(0);
+final class ListStudyExample {
+    static void run() {
+        List<String> backlog = new ArrayList<>();
+        backlog.add("Design classes");
+        backlog.add("Write unit tests");
+        backlog.add("Review edge cases");
+        backlog.add(1, "Document assumptions");
+        backlog.set(0, "Design readable classes");
 
-        Objects[]obj = (Objects[]) str.toArray();
-        System.out.println(obj);
+        System.out.println("ArrayList backlog:");
+        printElements(backlog);
 
+        List<String> deploymentQueue = new LinkedList<>(backlog);
+        deploymentQueue.remove("Review edge cases");
+        deploymentQueue.add("Deploy to staging");
+
+        System.out.println();
+        System.out.println("LinkedList deployment queue:");
+        printElements(deploymentQueue);
+
+        List<String> immutableChecklist = List.of(
+                "Understand the interface",
+                "Choose the right implementation",
+                "Avoid unnecessary mutation"
+        );
+
+        System.out.println();
+        System.out.println("Immutable study checklist: " + immutableChecklist);
+        System.out.println("First checklist item: " + immutableChecklist.get(0));
     }
 
+    private static void printElements(List<String> items) {
+        for (int index = 0; index < items.size(); index++) {
+            System.out.println((index + 1) + ". " + items.get(index));
+        }
+    }
 }
