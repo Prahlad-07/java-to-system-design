@@ -70,7 +70,7 @@ class CabBookingService {
     }
 }
 
-class Driver {
+class  Driver {
     private final String id;
     private final String name;
     private int currentLocation;
@@ -101,6 +101,16 @@ class Driver {
     public void completeRide(int dropLocation) {
         currentLocation = dropLocation;
         available = true;
+    }
+
+    @Override
+    public String toString() {
+        return "Driver{"
+                + "id='" + id + '\''
+                + ", name='" + name + '\''
+                + ", currentLocation=" + currentLocation
+                + ", available=" + available
+                + '}';
     }
 }
 

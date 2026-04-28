@@ -1,117 +1,45 @@
-# Core and Advance Java Study Repo
+# Java Interview Preparation Workspace
 
-This project is now organized as a small Java learning workspace. Each folder contains short, runnable examples so you can study one concept at a time and then move to a realistic low-level design example.
+This repository is now organized into four clear study tracks so your Java preparation, system design preparation, design patterns practice, and SOLID principle revision are separated cleanly.
 
-## Folder Structure
+## Top-Level Structure
 
-- `src/Basic`
-  Simple syntax, lists, maps, loops, and basic data handling.
-- `src/CollectionFramework`
-  `List`, `ArrayList`, `LinkedList`, `Set`, `Map`, `Queue`, and immutable list examples.
-- `src/ComparableComparator`
-  Custom sorting with `Comparator`.
-- `src/Annotations`
-  Built-in annotations such as `@Override` and `@Deprecated`.
-- `src/DateTime`
-  `LocalDate`, `LocalTime`, and `LocalDateTime` examples.
-- `src/Enums`
-  Fixed state modeling with Java enums.
-- `src/ExceptionHanling`
-  Basic exception flow, custom exception design, and a small library example.
-- `src/FileHandling`
-  File operations using `Path` and `Files`.
-- `src/Functional_Programming`
-  Functional interface, lambda, predicate, function, and consumer usage.
-- `src/Generics`
-  Generic classes and type-safe reusable code.
-- `src/Multithreading`
-  Basic thread creation and coordination with `join`.
-- `src/OOP`
-  Objects, constructors, encapsulation, inheritance, abstraction, interfaces, and records.
-- `src/OOP/temp`
-  Extra interface and polymorphism practice.
-- `src/TightCoupling`
-  Example of hard-coded dependency design.
-- `src/LooseCoupling`
-  Example of constructor injection and swappable behavior.
-- `src/Optionals`
-  Safe null handling with `Optional`.
-- `src/Streams`
-  Declarative collection processing with Stream API.
-- `src/WrapperClass`
-  Wrapper classes, parsing, autoboxing, and unboxing.
-- `src/SystemDesign/ParkingLot`
-  A clean low-level design example using classes, enums, collections, and object collaboration.
-- `src/SystemDesign`
-  A curated set of 15 fresher-level system design problems with runnable Java demos.
+- `Complete-Java/`
+  Core Java and advanced Java fundamentals.
+- `System-Design/`
+  Fresher-friendly low-level design problems with runnable Java examples.
+- `Design-Patterns/`
+  High-value creational, structural, and behavioral patterns for interviews.
+- `SOLID-Principles/`
+  One focused demo for each SOLID principle.
 
-## Suggested Study Order
+## Folder Details
 
-1. `Basic`
-2. `CollectionFramework`
-3. `WrapperClass`
-4. `Enums`
-5. `DateTime`
-6. `Generics`
-7. `Optionals`
-8. `ExceptionHanling`
-9. `OOP`
-10. `ComparableComparator`
-11. `TightCoupling` and `LooseCoupling`
-12. `Functional_Programming`
-13. `Streams`
-14. `Multithreading`
-15. `FileHandling`
-16. `Annotations`
-17. `SystemDesign`
+### `Complete-Java/src`
 
-## How To Compile
+This section contains your Java core and advanced study material:
 
-```bash
-javac -d out/production/Advanced-Java $(find src -name "*.java")
-```
+- `Annotations`
+- `Basic`
+- `CollectionFramework`
+- `ComparableComparator`
+- `DateTime`
+- `Enums`
+- `ExceptionHanling`
+- `FileHandling`
+- `Functional_Programming`
+- `Generics`
+- `LooseCoupling`
+- `Multithreading`
+- `OOP`
+- `Optionals`
+- `Streams`
+- `TightCoupling`
+- `WrapperClass`
 
-## How To Run
+### `System-Design/src/SystemDesign`
 
-Run any class with a `main` method. Example:
-
-```bash
-java -cp out/production/Advanced-Java SystemDesign.ParkingLot.ParkingLotDemo
-```
-
-Other useful entry points:
-
-- `Basic.test1`
-- `CollectionFramework.list`
-- `CollectionFramework.SetDemo`
-- `CollectionFramework.MapDemo`
-- `CollectionFramework.QueueDemo`
-- `ExceptionHanling.LibraryDemo`
-- `Generics.GenericBoxDemo`
-- `Streams.StreamDemo`
-- `OOP.test`
-- `LooseCoupling.AppMain`
-- `TightCoupling.AppMain`
-- `SystemDesign.SystemDesignRoadmap`
-- `SystemDesign.ParkingLot.ParkingLotDemo`
-- `SystemDesign.LibraryManagement.LibraryManagementDemo`
-- `SystemDesign.VendingMachine.VendingMachineDemo`
-- `SystemDesign.ATM.ATMDemo`
-- `SystemDesign.ElevatorSystem.ElevatorSystemDemo`
-- `SystemDesign.BookMyShow.BookMyShowDemo`
-- `SystemDesign.Splitwise.SplitwiseDemo`
-- `SystemDesign.CabBooking.CabBookingDemo`
-- `SystemDesign.FoodDelivery.FoodDeliveryDemo`
-- `SystemDesign.MeetingScheduler.MeetingSchedulerDemo`
-- `SystemDesign.LRUCache.LRUCacheDemo`
-- `SystemDesign.RateLimiter.RateLimiterDemo`
-- `SystemDesign.URLShortener.URLShortenerDemo`
-- `SystemDesign.SnakeAndLadder.SnakeAndLadderDemo`
-- `SystemDesign.TicTacToe.TicTacToeDemo`
-
-## System Design Problems
-
-The `src/SystemDesign` folder now contains these 15 commonly discussed fresher-level low-level design problems:
+This section contains 15 fresher-level low-level design problems:
 
 1. `ParkingLot`
 2. `LibraryManagement`
@@ -129,16 +57,95 @@ The `src/SystemDesign` folder now contains these 15 commonly discussed fresher-l
 14. `SnakeAndLadder`
 15. `TicTacToe`
 
-Suggested study order inside system design:
+### `Design-Patterns/src/DesignPatterns`
 
-1. Start with `SystemDesign.SystemDesignRoadmap`
-2. Study `ParkingLot`, `LibraryManagement`, `VendingMachine`, and `ATM`
-3. Move to `ElevatorSystem`, `BookMyShow`, `Splitwise`, and `CabBooking`
-4. Then study `FoodDelivery`, `MeetingScheduler`, `LRUCache`, `RateLimiter`, and `URLShortener`
-5. Finish with `SnakeAndLadder` and `TicTacToe` for game-based modeling practice
+This section contains the most useful interview-oriented design patterns:
 
-## Why This Structure Works
+- `Creational/SingletonPatternDemo`
+- `Creational/FactoryPatternDemo`
+- `Creational/BuilderPatternDemo`
+- `Structural/AdapterPatternDemo`
+- `Structural/DecoratorPatternDemo`
+- `Behavioral/StrategyPatternDemo`
+- `Behavioral/ObserverPatternDemo`
 
-- One concept per file or small group of files.
-- Small runnable demos instead of only theory.
-- A realistic system design example at the end so the Java basics connect to design thinking.
+### `SOLID-Principles/src/SOLIDPrinciples`
+
+This section contains one focused example for each principle:
+
+- `SRP/SRPDemo`
+- `OCP/OCPDemo`
+- `LSP/LSPDemo`
+- `ISP/ISPDemo`
+- `DIP/DIPDemo`
+
+## Recommended Study Order
+
+1. Finish `Complete-Java`
+2. Study `SOLID-Principles`
+3. Study `Design-Patterns`
+4. Move to `System-Design`
+
+That order works well because:
+
+- Java basics make class modeling easier.
+- SOLID improves the way you explain design decisions.
+- Design patterns give you reusable design vocabulary.
+- System design becomes easier when the first three are already familiar.
+
+## Compile Everything
+
+```bash
+javac -d out/production/Advanced-Java $(find Complete-Java/src System-Design/src Design-Patterns/src SOLID-Principles/src -name "*.java")
+```
+
+## Run Example Entry Points
+
+### Complete Java
+
+```bash
+java -cp out/production/Advanced-Java Basic.test1
+java -cp out/production/Advanced-Java CollectionFramework.MapDemo
+java -cp out/production/Advanced-Java Streams.StreamDemo
+java -cp out/production/Advanced-Java OOP.test
+```
+
+### System Design
+
+```bash
+java -cp out/production/Advanced-Java SystemDesign.SystemDesignRoadmap
+java -cp out/production/Advanced-Java SystemDesign.ParkingLot.ParkingLotDemo
+java -cp out/production/Advanced-Java SystemDesign.LRUCache.LRUCacheDemo
+java -cp out/production/Advanced-Java SystemDesign.RateLimiter.RateLimiterDemo
+```
+
+### Design Patterns
+
+```bash
+java -cp out/production/Advanced-Java DesignPatterns.DesignPatternsRoadmap
+java -cp out/production/Advanced-Java DesignPatterns.Creational.FactoryPatternDemo
+java -cp out/production/Advanced-Java DesignPatterns.Behavioral.StrategyPatternDemo
+```
+
+### SOLID Principles
+
+```bash
+java -cp out/production/Advanced-Java SOLIDPrinciples.SOLIDRoadmap
+java -cp out/production/Advanced-Java SOLIDPrinciples.SRP.SRPDemo
+java -cp out/production/Advanced-Java SOLIDPrinciples.DIP.DIPDemo
+```
+
+## Interview Use
+
+This layout is meant to support interview preparation in a practical way:
+
+- `Complete-Java` helps you answer Java syntax, OOP, collections, exceptions, generics, streams, and multithreading questions.
+- `SOLID-Principles` helps you explain design quality and maintainability.
+- `Design-Patterns` helps you explain common reusable design approaches.
+- `System-Design` helps you practice class modeling, responsibilities, state handling, and extension points.
+
+## Notes
+
+- Every Java example follows the same top comment format with author details and topic explanation.
+- Most folders use small runnable demos so you can learn by execution, not just by reading theory.
+- The system design section is intentionally in-memory and interview-oriented, which keeps the examples readable for learning.
