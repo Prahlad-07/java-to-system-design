@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Java-System-Design-Interview-Prep" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../Salon-Booking-System" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../ecommerce-microservices" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../starter" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../userAccessManagementSystem" vcs="Git" />
+  </component>
+</project>

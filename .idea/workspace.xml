@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="f6228381-fa12-4119-b6b1-1969fa0e077b" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/Java-System-Design-Interview-Prep/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/Java-System-Design-Interview-Prep/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Java-System-Design-Interview-Prep/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Java-System-Design-Interview-Prep/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Java-System-Design-Interview-Prep/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Java-System-Design-Interview-Prep/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Java-System-Design-Interview-Prep/Advanced-Java.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Java-System-Design-Interview-Prep/Advanced-Java.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Java-System-Design-Interview-Prep/Design-Patterns/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/Java-System-Design-Interview-Prep/Design-Patterns/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Java-System-Design-Interview-Prep/Design-Patterns/src/DesignPatterns/DesignPatternsRoadmap.java" beforeDir="false" afterPath="$PROJECT_DIR$/Java-System-Design-Interview-Prep/Design-Patterns/src/DesignPatterns/DesignPatternsRoadmap.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Java-System-Design-Interview-Prep/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/Java-System-Design-Interview-Prep/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Java-System-Design-Interview-Prep/SOLID-Principles/src/SOLIDPrinciples/DIP/DIPDemo.java" beforeDir="false" afterPath="$PROJECT_DIR$/Java-System-Design-Interview-Prep/SOLID-Principles/src/SOLIDPrinciples/DIP/DIPDemo.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Java-System-Design-Interview-Prep/SOLID-Principles/src/SOLIDPrinciples/SOLIDRoadmap.java" beforeDir="false" afterPath="$PROJECT_DIR$/Java-System-Design-Interview-Prep/SOLID-Principles/src/SOLIDPrinciples/SOLIDRoadmap.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Java-System-Design-Interview-Prep/System-Design/src/SystemDesign/SystemDesignRoadmap.java" beforeDir="false" afterPath="$PROJECT_DIR$/Java-System-Design-Interview-Prep/System-Design/src/SystemDesign/SystemDesignRoadmap.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ecommerce-microservices/product-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../ecommerce-microservices/product-service/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ecommerce-microservices/product-service/src/main/java/com/hoangtien2k3/productservice/api/ProductController.java" beforeDir="false" afterPath="$PROJECT_DIR$/../ecommerce-microservices/product-service/src/main/java/com/hoangtien2k3/productservice/api/ProductController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/config/data-source.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/config/data-source.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/controllers/authController.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/controllers/authController.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/controllers/requestsController.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/controllers/requestsController.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/controllers/softwareController.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/controllers/softwareController.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/dao/requestsDao.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/dao/requestsDao.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/dao/softwareDao.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/dao/softwareDao.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/entities/AccessRequest.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/entities/AccessRequest.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/entities/Software.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/entities/Software.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/middlewares/authMiddleware.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/middlewares/authMiddleware.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/middlewares/validators/authValidator.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/middlewares/validators/authValidator.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/middlewares/validators/roleValidator.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/middlewares/validators/roleValidator.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/routes/requestsRoutes.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/routes/requestsRoutes.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/routes/softwareRoutes.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/routes/softwareRoutes.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/services/authService.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/services/authService.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/services/requestsService.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/services/requestsService.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/services/softwareService.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-backend/src/services/softwareService.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/App.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/App.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/Main.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/Main.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/pages/AccessRequestForm.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/pages/AccessRequestForm.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/pages/CreateSoftwareForm.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/pages/CreateSoftwareForm.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/pages/LoginForm.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/pages/LoginForm.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/pages/PendingRequests.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/pages/PendingRequests.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/pages/SignupForm.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/pages/SignupForm.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/pages/SoftwareList.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/pages/SoftwareList.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/routes/AccessRoutes.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/routes/AccessRoutes.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/services/accessService.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/services/accessService.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/services/authService.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/services/authService.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/services/softwareService.ts" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/services/softwareService.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/styles/auth.css" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/styles/auth.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/styles/index.css" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/styles/index.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/styles/pendingRequests.css" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/styles/pendingRequests.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/styles/softwareList.css" beforeDir="false" afterPath="$PROJECT_DIR$/../userAccessManagementSystem/user-access-frontend/src/styles/softwareList.css" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/Java-System-Design-Interview-Prep" />
+    <option name="ROOT_SYNC" value="DONT_SYNC" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {}
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Prahlad-07/Core-and-Advance-Java.git&quot;,
+    &quot;accountId&quot;: &quot;656a6209-6b12-4d19-ba37-066aa700f124&quot;
+  }
+}</component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3CibURtWXsygSUuNVFJkBFlvarH" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.DateTimeDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.InheritanceDemo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ObjDemo.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.go.formatter.settings.were.checked&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager" selected="Application.AnnotationDemo">
+    <configuration type="Application" factoryName="Application" temporary="true">
+      <option name="MAIN_CLASS_NAME" value="DateTime.DateTimeDemo" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="DateTime.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="AnnotationDemo" type="Application" factoryName="Application" temporary="true">
+      <option name="MAIN_CLASS_NAME" value="OOP.InheritanceDemo" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="OOP.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ObjDemo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="OOP.ObjDemo" />
+      <module name="Advanced-Java" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="OOP.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.AnnotationDemo" />
+        <item itemvalue="Application.ObjDemo" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f6228381-fa12-4119-b6b1-1969fa0e077b" name="Changes" comment="" />
+      <created>1776871352897</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1776871352897</updated>
+      <workItem from="1776871353913" duration="2629000" />
+      <workItem from="1776935823237" duration="5736000" />
+      <workItem from="1777004665202" duration="2491000" />
+      <workItem from="1777355900487" duration="6129000" />
+      <workItem from="1777372149128" duration="3544000" />
+      <workItem from="1777452543268" duration="21000" />
+      <workItem from="1777452581212" duration="565000" />
+      <workItem from="1777453211445" duration="1795000" />
+      <workItem from="1777522599290" duration="3576000" />
+      <workItem from="1779084704396" duration="1208000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/OOP/ObjDemo.java</url>
+          <line>13</line>
+          <properties class="OOP.ObjDemo">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
